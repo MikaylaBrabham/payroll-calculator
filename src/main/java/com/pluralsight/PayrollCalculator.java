@@ -24,7 +24,7 @@ public class PayrollCalculator {
         //display the employee's name and gross pay
         System.out.print(name + "'s gross pay is: $" + grossPay);
 
-        // calculate overtime pay for 40+ hours making 1.5 times the regular pay rate
+        // calculate overtime pay for 40+ hours making 1.5 times the regular pay rates
         if (hoursWorked > 40) {
             float overTimeHours = hoursWorked - 40;
             float overTimePay = overTimeHours * PayRate * 1.5f;
